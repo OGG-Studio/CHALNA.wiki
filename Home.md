@@ -1,1 +1,3 @@
-Welcome to the CHALNA wiki!
+Hello!
+
+Welcome for a moment!
