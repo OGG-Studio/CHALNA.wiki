@@ -36,3 +36,5 @@ Role : Picture&Video function development, planning
 ------------------------------
 
 ## Timeline
+![timeline1](https://github.com/wonwoowon/ArduinoWithSoundServoDf/blob/master/타임라인1.png)
+![timeline2](https://github.com/wonwoowon/ArduinoWithSoundServoDf/blob/master/타임라인2.png)
