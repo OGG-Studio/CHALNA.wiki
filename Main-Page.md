@@ -21,14 +21,17 @@ We also offer stop motion video effect and export by gif.
 
 ## Member introduction
 
-- Moon jihwan (git@PhilipBox)
+<pre><code>Moon jihwan (git@PhilipBox)
 Role : Function development, planning
+</code></pre>
 
-- Yun Jieun (git@wonwoowon)
+<pre><code>Yun Jieun (git@wonwoowon)
 Role : Design, XML, documentation
+</code></pre>
 
-- Jang haewoong (git@Longseabear)
+<pre><code>Jang haewoong (git@Longseabear)
 Role : Picture&Video function development, planning
+</code></pre>
 
 ------------------------------
 
