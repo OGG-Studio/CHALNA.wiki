@@ -8,7 +8,7 @@ Have you ever seen video of a pregnant woman's belly gradually full or made stop
 But it's very hard to control photo composition every time you take a picture.
 So, we made it!
 
-### Frame art Support app, Chalna!
+### Frame art Support app, CHALNA !
 
 We support frame art, by offering composition guide.
 You can manage project and schedule easily.
